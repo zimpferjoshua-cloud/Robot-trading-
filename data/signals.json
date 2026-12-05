@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:17:32.381808+00:00",
+  "updated_at": "2026-12-05T02:58:05.905946+00:00",
   "signals": [
     {
       "ticker": "AAPL",
@@ -17,7 +17,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:14.235440+00:00"
+      "horodatage": "2026-12-05T02:57:49.126764+00:00"
     },
     {
       "ticker": "MSFT",
@@ -31,11 +31,11 @@
         "sma50": 515.95,
         "rsi": 16.3,
         "macd_histogramme": -4.89,
-        "atr": 16.34
+        "atr": 16.35
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:14.972165+00:00"
+      "horodatage": "2026-12-05T02:57:49.789245+00:00"
     },
     {
       "ticker": "GOOGL",
@@ -53,7 +53,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:15.650017+00:00"
+      "horodatage": "2026-12-05T02:57:50.461206+00:00"
     },
     {
       "ticker": "AMZN",
@@ -71,7 +71,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:16.458874+00:00"
+      "horodatage": "2026-12-05T02:57:51.082327+00:00"
     },
     {
       "ticker": "NVDA",
@@ -89,7 +89,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:17.185558+00:00"
+      "horodatage": "2026-12-05T02:57:51.747415+00:00"
     },
     {
       "ticker": "META",
@@ -107,7 +107,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:17.850102+00:00"
+      "horodatage": "2026-12-05T02:57:52.382611+00:00"
     },
     {
       "ticker": "TSLA",
@@ -125,8 +125,8 @@
         "atr": 19.18
       },
       "stop_loss_suggere": 372.29,
-      "take_profit_suggere": 468.19,
-      "horodatage": "2026-12-04T21:17:18.518292+00:00"
+      "take_profit_suggere": 468.2,
+      "horodatage": "2026-12-05T02:57:53.023726+00:00"
     },
     {
       "ticker": "JPM",
@@ -144,7 +144,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:19.238934+00:00"
+      "horodatage": "2026-12-05T02:57:53.701740+00:00"
     },
     {
       "ticker": "V",
@@ -161,9 +161,9 @@
         "macd_histogramme": 0.431,
         "atr": 8.61
       },
-      "stop_loss_suggere": 413.76,
-      "take_profit_suggere": 456.79,
-      "horodatage": "2026-12-04T21:17:19.920896+00:00"
+      "stop_loss_suggere": 413.75,
+      "take_profit_suggere": 456.81,
+      "horodatage": "2026-12-05T02:57:54.358377+00:00"
     },
     {
       "ticker": "JNJ",
@@ -181,7 +181,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:20.706341+00:00"
+      "horodatage": "2026-12-05T02:57:55.061923+00:00"
     },
     {
       "ticker": "WMT",
@@ -199,7 +199,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:21.468842+00:00"
+      "horodatage": "2026-12-05T02:57:55.765611+00:00"
     },
     {
       "ticker": "PG",
@@ -217,7 +217,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:22.209162+00:00"
+      "horodatage": "2026-12-05T02:57:56.482345+00:00"
     },
     {
       "ticker": "MA",
@@ -234,9 +234,9 @@
         "macd_histogramme": 0.292,
         "atr": 13.62
       },
-      "stop_loss_suggere": 640.83,
-      "take_profit_suggere": 708.91,
-      "horodatage": "2026-12-04T21:17:22.919629+00:00"
+      "stop_loss_suggere": 640.82,
+      "take_profit_suggere": 708.92,
+      "horodatage": "2026-12-05T02:57:57.132358+00:00"
     },
     {
       "ticker": "HD",
@@ -250,29 +250,29 @@
         "sma50": 322.71,
         "rsi": 60.8,
         "macd_histogramme": -0.28,
-        "atr": 8.66
+        "atr": 8.67
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:23.668932+00:00"
+      "horodatage": "2026-12-05T02:57:57.823953+00:00"
     },
     {
       "ticker": "DIS",
       "action": "ATTENTE",
-      "prix": 129.99,
+      "prix": 130.03,
       "raisons": [
         "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
       ],
       "indicateurs": {
         "sma20": 122.73,
-        "sma50": 114.57,
+        "sma50": 114.58,
         "rsi": 70.7,
-        "macd_histogramme": 0.651,
+        "macd_histogramme": 0.654,
         "atr": 3.42
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:24.428479+00:00"
+      "horodatage": "2026-12-05T02:57:58.524132+00:00"
     },
     {
       "ticker": "BAC",
@@ -282,33 +282,33 @@
         "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
       ],
       "indicateurs": {
-        "sma20": 49.07,
-        "sma50": 51.0,
-        "rsi": 25.0,
-        "macd_histogramme": -0.018,
-        "atr": 1.17
+        "sma20": 48.75,
+        "sma50": 50.66,
+        "rsi": 26.0,
+        "macd_histogramme": 0.003,
+        "atr": 1.15
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:25.163439+00:00"
+      "horodatage": "2026-12-05T02:57:59.210743+00:00"
     },
     {
       "ticker": "XOM",
       "action": "ATTENTE",
-      "prix": 162.27,
+      "prix": 162.3,
       "raisons": [
         "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
       ],
       "indicateurs": {
         "sma20": 162.66,
         "sma50": 168.14,
-        "rsi": 35.2,
-        "macd_histogramme": 0.273,
+        "rsi": 35.3,
+        "macd_histogramme": 0.275,
         "atr": 3.38
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:25.903609+00:00"
+      "horodatage": "2026-12-05T02:57:59.914170+00:00"
     },
     {
       "ticker": "PFE",
@@ -326,7 +326,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:26.679079+00:00"
+      "horodatage": "2026-12-05T02:58:00.628766+00:00"
     },
     {
       "ticker": "KO",
@@ -344,7 +344,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:27.455095+00:00"
+      "horodatage": "2026-12-05T02:58:01.339916+00:00"
     },
     {
       "ticker": "NFLX",
@@ -362,7 +362,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:28.199302+00:00"
+      "horodatage": "2026-12-05T02:58:01.967831+00:00"
     },
     {
       "ticker": "ADBE",
@@ -380,7 +380,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:28.901954+00:00"
+      "horodatage": "2026-12-05T02:58:02.670607+00:00"
     },
     {
       "ticker": "CRM",
@@ -398,7 +398,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:29.628257+00:00"
+      "horodatage": "2026-12-05T02:58:03.337874+00:00"
     },
     {
       "ticker": "INTC",
@@ -416,7 +416,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:30.374220+00:00"
+      "horodatage": "2026-12-05T02:58:04.012184+00:00"
     },
     {
       "ticker": "CSCO",
@@ -434,7 +434,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:31.109601+00:00"
+      "horodatage": "2026-12-05T02:58:04.662839+00:00"
     },
     {
       "ticker": "PEP",
@@ -444,15 +444,15 @@
         "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
       ],
       "indicateurs": {
-        "sma20": 142.11,
-        "sma50": 135.83,
-        "rsi": 32.9,
-        "macd_histogramme": -0.792,
-        "atr": 3.02
+        "sma20": 140.68,
+        "sma50": 134.41,
+        "rsi": 35.6,
+        "macd_histogramme": -0.69,
+        "atr": 2.99
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-04T21:17:31.881565+00:00"
+      "horodatage": "2026-12-05T02:58:05.405696+00:00"
     }
   ]
 }

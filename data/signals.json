@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:39:42.062022+00:00",
+  "updated_at": "2026-12-25T19:08:05.571909+00:00",
   "signals": [
     {
       "ticker": "AAPL",
@@ -17,7 +17,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:25.421736+00:00"
+      "horodatage": "2026-12-25T19:07:45.257767+00:00"
     },
     {
       "ticker": "MSFT",
@@ -31,11 +31,11 @@
         "sma50": 495.15,
         "rsi": 56.6,
         "macd_histogramme": 4.463,
-        "atr": 13.43
+        "atr": 13.44
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:26.091540+00:00"
+      "horodatage": "2026-12-25T19:07:46.095335+00:00"
     },
     {
       "ticker": "GOOGL",
@@ -54,7 +54,7 @@
       },
       "stop_loss_suggere": 276.69,
       "take_profit_suggere": 317.24,
-      "horodatage": "2026-12-24T23:39:26.730975+00:00"
+      "horodatage": "2026-12-25T19:07:46.881415+00:00"
     },
     {
       "ticker": "AMZN",
@@ -72,7 +72,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:27.363958+00:00"
+      "horodatage": "2026-12-25T19:07:47.612756+00:00"
     },
     {
       "ticker": "NVDA",
@@ -90,7 +90,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:28.068127+00:00"
+      "horodatage": "2026-12-25T19:07:48.416902+00:00"
     },
     {
       "ticker": "META",
@@ -108,7 +108,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:28.696360+00:00"
+      "horodatage": "2026-12-25T19:07:49.167712+00:00"
     },
     {
       "ticker": "TSLA",
@@ -123,11 +123,11 @@
         "sma50": 382.97,
         "rsi": 42.8,
         "macd_histogramme": 2.653,
-        "atr": 17.2
+        "atr": 17.21
       },
-      "stop_loss_suggere": 359.12,
-      "take_profit_suggere": 445.12,
-      "horodatage": "2026-12-24T23:39:29.309344+00:00"
+      "stop_loss_suggere": 359.11,
+      "take_profit_suggere": 445.14,
+      "horodatage": "2026-12-25T19:07:49.934961+00:00"
     },
     {
       "ticker": "JPM",
@@ -145,7 +145,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:29.997090+00:00"
+      "horodatage": "2026-12-25T19:07:50.743336+00:00"
     },
     {
       "ticker": "V",
@@ -159,11 +159,11 @@
         "sma50": 420.82,
         "rsi": 63.3,
         "macd_histogramme": 0.995,
-        "atr": 7.34
+        "atr": 7.35
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:30.648653+00:00"
+      "horodatage": "2026-12-25T19:07:51.544359+00:00"
     },
     {
       "ticker": "JNJ",
@@ -181,7 +181,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:31.381069+00:00"
+      "horodatage": "2026-12-25T19:07:52.420609+00:00"
     },
     {
       "ticker": "WMT",
@@ -199,7 +199,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:32.096655+00:00"
+      "horodatage": "2026-12-25T19:07:53.244401+00:00"
     },
     {
       "ticker": "PG",
@@ -217,7 +217,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:32.800456+00:00"
+      "horodatage": "2026-12-25T19:07:54.107879+00:00"
     },
     {
       "ticker": "MA",
@@ -236,7 +236,7 @@
       },
       "stop_loss_suggere": 662.67,
       "take_profit_suggere": 719.72,
-      "horodatage": "2026-12-24T23:39:33.454199+00:00"
+      "horodatage": "2026-12-25T19:07:54.938774+00:00"
     },
     {
       "ticker": "HD",
@@ -254,7 +254,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:34.114084+00:00"
+      "horodatage": "2026-12-25T19:07:55.768791+00:00"
     },
     {
       "ticker": "DIS",
@@ -272,7 +272,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:34.822028+00:00"
+      "horodatage": "2026-12-25T19:07:56.616570+00:00"
     },
     {
       "ticker": "BAC",
@@ -290,7 +290,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:35.535470+00:00"
+      "horodatage": "2026-12-25T19:07:57.475001+00:00"
     },
     {
       "ticker": "XOM",
@@ -308,7 +308,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:36.226249+00:00"
+      "horodatage": "2026-12-25T19:07:58.366573+00:00"
     },
     {
       "ticker": "PFE",
@@ -326,7 +326,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:36.918424+00:00"
+      "horodatage": "2026-12-25T19:07:59.274590+00:00"
     },
     {
       "ticker": "KO",
@@ -344,7 +344,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:37.629370+00:00"
+      "horodatage": "2026-12-25T19:08:00.160082+00:00"
     },
     {
       "ticker": "NFLX",
@@ -362,7 +362,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:38.250444+00:00"
+      "horodatage": "2026-12-25T19:08:00.917603+00:00"
     },
     {
       "ticker": "ADBE",
@@ -380,7 +380,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:38.911973+00:00"
+      "horodatage": "2026-12-25T19:08:01.747746+00:00"
     },
     {
       "ticker": "CRM",
@@ -398,7 +398,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:39.553985+00:00"
+      "horodatage": "2026-12-25T19:08:02.517262+00:00"
     },
     {
       "ticker": "INTC",
@@ -416,7 +416,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:40.219646+00:00"
+      "horodatage": "2026-12-25T19:08:03.329650+00:00"
     },
     {
       "ticker": "CSCO",
@@ -434,7 +434,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:40.864829+00:00"
+      "horodatage": "2026-12-25T19:08:04.150629+00:00"
     },
     {
       "ticker": "PEP",
@@ -452,7 +452,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2026-12-24T23:39:41.561810+00:00"
+      "horodatage": "2026-12-25T19:08:05.071684+00:00"
     }
   ]
 }

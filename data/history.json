@@ -190513,5 +190513,463 @@
         "horodatage": "2026-12-24T23:39:41.561810+00:00"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-25T19:08:05.638721+00:00",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "action": "ATTENTE",
+        "prix": 345.67,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 343.42,
+          "sma50": 345.58,
+          "rsi": 49.8,
+          "macd_histogramme": 0.417,
+          "atr": 6.44
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:45.257767+00:00"
+      },
+      {
+        "ticker": "MSFT",
+        "action": "ATTENTE",
+        "prix": 466.63,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 456.63,
+          "sma50": 495.15,
+          "rsi": 56.6,
+          "macd_histogramme": 4.463,
+          "atr": 13.44
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:46.095335+00:00"
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "ACHAT",
+        "prix": 292.91,
+        "raisons": [
+          "Tendance haussière confirmée, momentum en accélération",
+          "RSI à 56 (marge avant surachat)"
+        ],
+        "indicateurs": {
+          "sma20": 282.66,
+          "sma50": 292.46,
+          "rsi": 56.5,
+          "macd_histogramme": 3.018,
+          "atr": 8.11
+        },
+        "stop_loss_suggere": 276.69,
+        "take_profit_suggere": 317.24,
+        "horodatage": "2026-12-25T19:07:46.881415+00:00"
+      },
+      {
+        "ticker": "AMZN",
+        "action": "ATTENTE",
+        "prix": 274.21,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 259.69,
+          "sma50": 257.7,
+          "rsi": 72.0,
+          "macd_histogramme": 2.318,
+          "atr": 6.13
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:47.612756+00:00"
+      },
+      {
+        "ticker": "NVDA",
+        "action": "ATTENTE",
+        "prix": 141.83,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 137.54,
+          "sma50": 167.02,
+          "rsi": 52.3,
+          "macd_histogramme": 3.475,
+          "atr": 7.06
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:48.416902+00:00"
+      },
+      {
+        "ticker": "META",
+        "action": "ATTENTE",
+        "prix": 736.89,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 671.81,
+          "sma50": 648.5,
+          "rsi": 78.5,
+          "macd_histogramme": 8.959,
+          "atr": 24.1
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:49.167712+00:00"
+      },
+      {
+        "ticker": "TSLA",
+        "action": "ACHAT",
+        "prix": 393.52,
+        "raisons": [
+          "Tendance haussière confirmée, momentum en accélération",
+          "RSI à 43 (marge avant surachat)"
+        ],
+        "indicateurs": {
+          "sma20": 385.5,
+          "sma50": 382.97,
+          "rsi": 42.8,
+          "macd_histogramme": 2.653,
+          "atr": 17.21
+        },
+        "stop_loss_suggere": 359.11,
+        "take_profit_suggere": 445.14,
+        "horodatage": "2026-12-25T19:07:49.934961+00:00"
+      },
+      {
+        "ticker": "JPM",
+        "action": "ATTENTE",
+        "prix": 311.5,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 309.69,
+          "sma50": 324.47,
+          "rsi": 43.8,
+          "macd_histogramme": 1.633,
+          "atr": 6.33
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:50.743336+00:00"
+      },
+      {
+        "ticker": "V",
+        "action": "ATTENTE",
+        "prix": 447.41,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 431.23,
+          "sma50": 420.82,
+          "rsi": 63.3,
+          "macd_histogramme": 0.995,
+          "atr": 7.35
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:51.544359+00:00"
+      },
+      {
+        "ticker": "JNJ",
+        "action": "ATTENTE",
+        "prix": 257.76,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 261.45,
+          "sma50": 266.46,
+          "rsi": 28.9,
+          "macd_histogramme": -0.348,
+          "atr": 4.95
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:52.420609+00:00"
+      },
+      {
+        "ticker": "WMT",
+        "action": "ATTENTE",
+        "prix": 124.71,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 124.57,
+          "sma50": 124.33,
+          "rsi": 43.5,
+          "macd_histogramme": -0.184,
+          "atr": 2.24
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:53.244401+00:00"
+      },
+      {
+        "ticker": "PG",
+        "action": "ATTENTE",
+        "prix": 176.49,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 174.13,
+          "sma50": 168.56,
+          "rsi": 52.0,
+          "macd_histogramme": -0.313,
+          "atr": 2.42
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:54.107879+00:00"
+      },
+      {
+        "ticker": "MA",
+        "action": "ACHAT",
+        "prix": 685.49,
+        "raisons": [
+          "Tendance haussière confirmée, momentum en accélération",
+          "RSI à 59 (marge avant surachat)"
+        ],
+        "indicateurs": {
+          "sma20": 664.0,
+          "sma50": 649.18,
+          "rsi": 59.4,
+          "macd_histogramme": 0.935,
+          "atr": 11.41
+        },
+        "stop_loss_suggere": 662.67,
+        "take_profit_suggere": 719.72,
+        "horodatage": "2026-12-25T19:07:54.938774+00:00"
+      },
+      {
+        "ticker": "HD",
+        "action": "ATTENTE",
+        "prix": 332.4,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 342.82,
+          "sma50": 336.92,
+          "rsi": 24.3,
+          "macd_histogramme": -2.235,
+          "atr": 6.07
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:55.768791+00:00"
+      },
+      {
+        "ticker": "DIS",
+        "action": "ATTENTE",
+        "prix": 136.27,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 130.3,
+          "sma50": 121.02,
+          "rsi": 68.1,
+          "macd_histogramme": 0.014,
+          "atr": 2.6
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:56.616570+00:00"
+      },
+      {
+        "ticker": "BAC",
+        "action": "ATTENTE",
+        "prix": 47.45,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 46.57,
+          "sma50": 48.47,
+          "rsi": 54.9,
+          "macd_histogramme": 0.344,
+          "atr": 0.98
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:57.475001+00:00"
+      },
+      {
+        "ticker": "XOM",
+        "action": "ATTENTE",
+        "prix": 160.16,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 157.77,
+          "sma50": 165.56,
+          "rsi": 46.6,
+          "macd_histogramme": 0.919,
+          "atr": 3.31
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:58.366573+00:00"
+      },
+      {
+        "ticker": "PFE",
+        "action": "ATTENTE",
+        "prix": 26.71,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 27.52,
+          "sma50": 28.46,
+          "rsi": 30.1,
+          "macd_histogramme": -0.095,
+          "atr": 0.64
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:07:59.274590+00:00"
+      },
+      {
+        "ticker": "KO",
+        "action": "ATTENTE",
+        "prix": 94.07,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 94.5,
+          "sma50": 94.72,
+          "rsi": 39.8,
+          "macd_histogramme": -0.179,
+          "atr": 1.38
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:00.160082+00:00"
+      },
+      {
+        "ticker": "NFLX",
+        "action": "ATTENTE",
+        "prix": 65.59,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 60.9,
+          "sma50": 62.39,
+          "rsi": 76.7,
+          "macd_histogramme": 0.844,
+          "atr": 1.91
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:00.917603+00:00"
+      },
+      {
+        "ticker": "ADBE",
+        "action": "ATTENTE",
+        "prix": 209.3,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 211.69,
+          "sma50": 230.8,
+          "rsi": 41.9,
+          "macd_histogramme": 0.956,
+          "atr": 7.72
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:01.747746+00:00"
+      },
+      {
+        "ticker": "CRM",
+        "action": "ATTENTE",
+        "prix": 156.67,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 171.34,
+          "sma50": 200.9,
+          "rsi": 21.8,
+          "macd_histogramme": 0.067,
+          "atr": 5.56
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:02.517262+00:00"
+      },
+      {
+        "ticker": "INTC",
+        "action": "ATTENTE",
+        "prix": 57.07,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 57.15,
+          "sma50": 64.89,
+          "rsi": 47.3,
+          "macd_histogramme": 1.113,
+          "atr": 3.2
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:03.329650+00:00"
+      },
+      {
+        "ticker": "CSCO",
+        "action": "ATTENTE",
+        "prix": 133.23,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 116.95,
+          "sma50": 107.66,
+          "rsi": 83.3,
+          "macd_histogramme": 1.69,
+          "atr": 5.02
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:04.150629+00:00"
+      },
+      {
+        "ticker": "PEP",
+        "action": "ATTENTE",
+        "prix": 141.93,
+        "raisons": [
+          "Aucun signal fort détecté — tendance et momentum ne sont pas alignés"
+        ],
+        "indicateurs": {
+          "sma20": 138.24,
+          "sma50": 137.76,
+          "rsi": 58.3,
+          "macd_histogramme": 0.341,
+          "atr": 2.83
+        },
+        "stop_loss_suggere": null,
+        "take_profit_suggere": null,
+        "horodatage": "2026-12-25T19:08:05.071684+00:00"
+      }
+    ]
   }
 ]

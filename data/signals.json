@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:38:00.508956+00:00",
+  "updated_at": "2027-01-02T01:46:35.421798+00:00",
   "signals": [
     {
       "ticker": "AAPL",
@@ -17,7 +17,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:40.352242+00:00"
+      "horodatage": "2027-01-02T01:46:19.268621+00:00"
     },
     {
       "ticker": "MSFT",
@@ -35,7 +35,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:41.188954+00:00"
+      "horodatage": "2027-01-02T01:46:19.905219+00:00"
     },
     {
       "ticker": "GOOGL",
@@ -53,7 +53,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:41.935470+00:00"
+      "horodatage": "2027-01-02T01:46:20.523997+00:00"
     },
     {
       "ticker": "AMZN",
@@ -71,7 +71,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:42.711888+00:00"
+      "horodatage": "2027-01-02T01:46:21.137123+00:00"
     },
     {
       "ticker": "NVDA",
@@ -89,7 +89,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:43.474844+00:00"
+      "horodatage": "2027-01-02T01:46:21.768320+00:00"
     },
     {
       "ticker": "META",
@@ -107,7 +107,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:44.235381+00:00"
+      "horodatage": "2027-01-02T01:46:22.383914+00:00"
     },
     {
       "ticker": "TSLA",
@@ -125,7 +125,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:45.013688+00:00"
+      "horodatage": "2027-01-02T01:46:22.983092+00:00"
     },
     {
       "ticker": "JPM",
@@ -143,7 +143,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:45.849806+00:00"
+      "horodatage": "2027-01-02T01:46:23.638624+00:00"
     },
     {
       "ticker": "V",
@@ -162,7 +162,7 @@
       },
       "stop_loss_suggere": 420.95,
       "take_profit_suggere": 454.18,
-      "horodatage": "2027-01-01T20:37:46.676569+00:00"
+      "horodatage": "2027-01-02T01:46:24.269097+00:00"
     },
     {
       "ticker": "JNJ",
@@ -180,7 +180,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:47.508432+00:00"
+      "horodatage": "2027-01-02T01:46:24.971060+00:00"
     },
     {
       "ticker": "WMT",
@@ -198,7 +198,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:48.366435+00:00"
+      "horodatage": "2027-01-02T01:46:25.649956+00:00"
     },
     {
       "ticker": "PG",
@@ -216,7 +216,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:49.187443+00:00"
+      "horodatage": "2027-01-02T01:46:26.371454+00:00"
     },
     {
       "ticker": "MA",
@@ -234,7 +234,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:50.001267+00:00"
+      "horodatage": "2027-01-02T01:46:27.012526+00:00"
     },
     {
       "ticker": "HD",
@@ -252,7 +252,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:50.814086+00:00"
+      "horodatage": "2027-01-02T01:46:27.665011+00:00"
     },
     {
       "ticker": "DIS",
@@ -270,7 +270,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:51.642156+00:00"
+      "horodatage": "2027-01-02T01:46:28.349949+00:00"
     },
     {
       "ticker": "BAC",
@@ -288,7 +288,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:52.451719+00:00"
+      "horodatage": "2027-01-02T01:46:29.024944+00:00"
     },
     {
       "ticker": "XOM",
@@ -306,7 +306,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:53.262132+00:00"
+      "horodatage": "2027-01-02T01:46:29.703300+00:00"
     },
     {
       "ticker": "PFE",
@@ -324,7 +324,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:54.131299+00:00"
+      "horodatage": "2027-01-02T01:46:30.377505+00:00"
     },
     {
       "ticker": "KO",
@@ -342,7 +342,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:55.040050+00:00"
+      "horodatage": "2027-01-02T01:46:31.075122+00:00"
     },
     {
       "ticker": "NFLX",
@@ -361,7 +361,7 @@
       },
       "stop_loss_suggere": 58.8,
       "take_profit_suggere": 67.65,
-      "horodatage": "2027-01-01T20:37:55.875005+00:00"
+      "horodatage": "2027-01-02T01:46:31.685302+00:00"
     },
     {
       "ticker": "ADBE",
@@ -379,7 +379,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:56.726512+00:00"
+      "horodatage": "2027-01-02T01:46:32.330757+00:00"
     },
     {
       "ticker": "CRM",
@@ -397,7 +397,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:57.595186+00:00"
+      "horodatage": "2027-01-02T01:46:32.950082+00:00"
     },
     {
       "ticker": "INTC",
@@ -415,7 +415,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:58.416516+00:00"
+      "horodatage": "2027-01-02T01:46:33.594652+00:00"
     },
     {
       "ticker": "CSCO",
@@ -433,7 +433,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:37:59.167339+00:00"
+      "horodatage": "2027-01-02T01:46:34.230255+00:00"
     },
     {
       "ticker": "PEP",
@@ -451,7 +451,7 @@
       },
       "stop_loss_suggere": null,
       "take_profit_suggere": null,
-      "horodatage": "2027-01-01T20:38:00.008729+00:00"
+      "horodatage": "2027-01-02T01:46:34.921470+00:00"
     }
   ]
 }
